@@ -1,0 +1,606 @@
+{
+  "version": "2.2",
+  "description": "Free-tier only: uniroter + opencode-zen + nous-portal + sensenova + zfb + 3dp(v4-flash/v4-pro)",
+  "last_updated": "2026-08-19",
+  "candidates": {
+    "uniroter/deepseek-v4-pro-0813:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "uniroter/deepseek-v4-flash-0731:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.0,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 5.0
+      }
+    },
+    "uniroter/glm-5.2:free": {
+      "provider": "uniroter",
+      "context_window": 128000,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.0,
+        "context": 3.0,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "uniroter/glm-4.7:free": {
+      "provider": "uniroter",
+      "context_window": 128000,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.5,
+        "context": 2.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "uniroter/laguna-s-2.1:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.0,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "uniroter/sensenova-6.8-flash-lite:free": {
+      "provider": "uniroter",
+      "context_window": 32768,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 1.5,
+        "context": 1.0,
+        "toolcall": 2.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 4.5
+      }
+    },
+    "uniroter/qwen3-max:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.0,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "uniroter/qwen3-coder-plus:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.0,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "uniroter/nemotron-3-ultra-550b-a55b:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "uniroter/nemotron-3-super-120b-a12b:free": {
+      "provider": "uniroter",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.0,
+        "context": 3.0,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 2.5
+      }
+    },
+    "uniroter/qwen3.5-4b:free": {
+      "provider": "uniroter",
+      "context_window": 32768,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 1.0,
+        "context": 1.0,
+        "toolcall": 2.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 5.0
+      }
+    },
+    "opencode-zen/deepseek-v4-flash-free": {
+      "provider": "opencode-zen",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.0,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 5.0
+      }
+    },
+    "opencode-zen/mimo-v2.5-free": {
+      "provider": "opencode-zen",
+      "context_window": 128000,
+      "thinking": false,
+      "vision": true,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.5,
+        "context": 3.0,
+        "toolcall": 2.5,
+        "vision": 5.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "opencode-zen/hy3-free": {
+      "provider": "opencode-zen",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.0,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "opencode-zen/nemotron-3-ultra-free": {
+      "provider": "opencode-zen",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "opencode-zen/nemotron-3.5-lightning-free": {
+      "provider": "opencode-zen",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "opencode-zen/laguna-s-2.1-free": {
+      "provider": "opencode-zen",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.0,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "sensenova/sensenova-6.8-flash-lite": {
+      "provider": "sensenova",
+      "context_window": 32768,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 1.5,
+        "context": 1.0,
+        "toolcall": 2.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 4.5
+      }
+    },
+    "sensenova/sensenova-6.7-flash-lite": {
+      "provider": "sensenova",
+      "context_window": 32768,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 1.5,
+        "context": 1.0,
+        "toolcall": 2.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 4.5
+      }
+    },
+    "sensenova/deepseek-v4-flash": {
+      "provider": "sensenova",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.0,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 4.5
+      }
+    },
+    "sensenova/glm-5.2": {
+      "provider": "sensenova",
+      "context_window": 128000,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.0,
+        "context": 3.0,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "zfb/gpt-5.5": {
+      "provider": "zfb",
+      "context_window": 128000,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.0,
+        "toolcall": 4.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "zfb/gpt-5.6-sol": {
+      "provider": "zfb",
+      "context_window": 128000,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.0,
+        "toolcall": 4.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "zfb/gpt-5.6-terra": {
+      "provider": "zfb",
+      "context_window": 128000,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.0,
+        "toolcall": 4.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "3dp/deepseek-v4-flash": {
+      "provider": "3dp",
+      "context_window": 131072,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.0,
+        "context": 3.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 5.0
+      }
+    },
+    "3dp/deepseek-v4-pro": {
+      "provider": "3dp",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.5
+      }
+    },
+    "nous-portal/meituan/longcat-2.0:free": {
+      "provider": "nous-portal",
+      "context_window": 1048576,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.5,
+        "context": 5.0,
+        "toolcall": 4.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "nous-portal/tencent/hy3:free": {
+      "provider": "nous-portal",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.5,
+        "toolcall": 3.5,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "nous-portal/upstage/solar-pro4:free": {
+      "provider": "nous-portal",
+      "context_window": 128000,
+      "thinking": false,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 4.0,
+        "context": 3.0,
+        "toolcall": 4.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    },
+    "nous-portal/stepfun/step-3.7-flash:free": {
+      "provider": "nous-portal",
+      "context_window": 128000,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 2.0,
+        "context": 2.5,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 4.5
+      }
+    },
+    "nous-portal/poolside/laguna-s-2.1:free": {
+      "provider": "nous-portal",
+      "context_window": 131072,
+      "thinking": true,
+      "vision": false,
+      "price_per_1k": 0.0,
+      "weights": {
+        "reasoning": 3.5,
+        "context": 3.0,
+        "toolcall": 3.0,
+        "vision": 0.0,
+        "cheap": 5.0,
+        "fast": 3.0
+      }
+    }
+  },
+  "occupants": {
+    "Architect": "nous-portal/meituan/longcat-2.0:free",
+    "Builder": "nous-portal/meituan/longcat-2.0:free",
+    "Crafter": "opencode-zen/mimo-v2.5-free",
+    "Scout": "3dp/deepseek-v4-flash"
+  },
+  "fallback_chains": {
+    "Architect": [
+      "nous-portal/meituan/longcat-2.0:free",
+      "zfb/gpt-5.6-sol",
+      "zfb/gpt-5.6-terra",
+      "zfb/gpt-5.5",
+      "3dp/deepseek-v4-pro",
+      "uniroter/deepseek-v4-pro-0813:free",
+      "nous-portal/upstage/solar-pro4:free",
+      "nous-portal/tencent/hy3:free",
+      "opencode-zen/nemotron-3-ultra-free"
+    ],
+    "Builder": [
+      "nous-portal/meituan/longcat-2.0:free",
+      "zfb/gpt-5.6-terra",
+      "zfb/gpt-5.6-sol",
+      "3dp/deepseek-v4-pro",
+      "uniroter/deepseek-v4-pro-0813:free",
+      "nous-portal/stepfun/step-3.7-flash:free",
+      "nous-portal/tencent/hy3:free",
+      "opencode-zen/nemotron-3.5-lightning-free"
+    ],
+    "Crafter": [
+      "opencode-zen/mimo-v2.5-free",
+      "opencode-zen/deepseek-v4-flash-free",
+      "3dp/deepseek-v4-flash",
+      "sensenova/deepseek-v4-flash",
+      "uniroter/sensenova-6.8-flash-lite:free"
+    ],
+    "Scout": [
+      "3dp/deepseek-v4-flash",
+      "uniroter/deepseek-v4-flash-0731:free",
+      "opencode-zen/deepseek-v4-flash-free",
+      "sensenova/deepseek-v4-flash",
+      "uniroter/qwen3.5-4b:free",
+      "uniroter/glm-5.2:free",
+      "sensenova/glm-5.2"
+    ]
+  },
+  "routing": {
+    "keywords": {
+      "strong": {
+        "Architect": [
+          "架构",
+          "设计",
+          "方案",
+          "review",
+          "design",
+          "plan"
+        ],
+        "Builder": [
+          "后端",
+          "实现",
+          "重构",
+          "API",
+          "数据库",
+          "backend",
+          "api",
+          "refactor",
+          "code"
+        ],
+        "Crafter": [
+          "前端",
+          "UI",
+          "CSS",
+          "文档",
+          "前端组件",
+          "frontend",
+          "ui",
+          "css",
+          "docs"
+        ],
+        "Scout": [
+          "搜索",
+          "验证",
+          "测试",
+          "查询",
+          "搜索代码",
+          "search",
+          "verify",
+          "test"
+        ]
+      },
+      "medium": {
+        "Architect": [
+          "复杂",
+          "计划",
+          "复杂推理",
+          "complex"
+        ],
+        "Builder": [
+          "数据模型",
+          "server",
+          "数据库表"
+        ],
+        "Crafter": [
+          "样式",
+          "页面",
+          "组件"
+        ],
+        "Scout": [
+          "快速",
+          "轻量",
+          "quick",
+          "check"
+        ]
+      },
+      "weak": {
+        "Architect": [
+          "build",
+          "write"
+        ],
+        "Builder": [
+          "build",
+          "write"
+        ],
+        "Crafter": [
+          "create"
+        ],
+        "Scout": [
+          "info",
+          "find"
+        ]
+      }
+    }
+  },
+  "task_history": [],
+  "backups": []
+}
